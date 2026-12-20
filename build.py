@@ -42,7 +42,7 @@ for section in ('Postdoctoral researchers','Students','Alumni'):
 bio+='</details>'
 page=read('template.html').replace('%%BUTTONS%%',buttons).replace('%%YEARS%%',year_buttons).replace('%%PAPERS%%','\n'.join(map(row,papers))).replace('%%PROFILE%%',bio)
 photo=root/'Picture1.png'
-src='data:image/png;base64,'+base64.b64encode(photo.read_bytes()).decode() if photo.exists() else 'Picture1.png'
+src='data:image/png;base64,'+base64.b64encode(photo.read_bytes()).decode()
 page=page.replace('%%PHOTO%%',src)
 (root/'index.html').write_text(page,encoding='utf-8')
 print(len(papers),'publications')

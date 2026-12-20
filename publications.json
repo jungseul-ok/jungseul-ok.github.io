@@ -1,0 +1,1305 @@
+[
+  {
+    "id": 36,
+    "title": "Interaction-Aware Influence Functions for Group Attribution",
+    "authors": "Jaeseung Heo, Kyeongheung Yun, Youngbin Choi, Sehyun Hwang, Jungseul Ok, and Dongwoo Kim",
+    "venue": "ICLR 2027",
+    "url": "https://arxiv.org/abs/2605.15675",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "group",
+    "summary": "How does removing a group of training examples change a prediction when the examples interact?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "MMTB: Evaluating Terminal Agents on Multimedia-File Tasks",
+    "authors": "Chiyeong Heo, Jaechang Kim, Junhyuk Kwon, Hoyoung Kim, Dongmin Park, Jonghyun Lee, Beongjun Choi, and Jungseul Ok",
+    "venue": "ICLR 2027",
+    "url": "https://mm-tbench.github.io/multimedia-terminal-bench",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "media",
+    "summary": "Can a terminal agent edit images, audio and video files using command-line tools?",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Rising Multi-Armed Bandits with Known Horizons",
+    "authors": "Seockbean Song, Chenyu Gan, Youngsik Yoon, Siwei Wang, Wei Chen, and Jungseul Ok",
+    "venue": "ICLR 2027",
+    "url": "https://arxiv.org/abs/2602.10727",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "rise",
+    "summary": "How should a learner spend a fixed budget when each option improves with use?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Dynamic Expert Pruning for Multi-Agent Systems",
+    "authors": "Jabin Koo, Soheil Abbasloo, Sungjae Lee, and Jungseul Ok",
+    "venue": "ICLR 2027",
+    "url": "https://www.microsoft.com/en-us/research/publication/dynamic-expert-pruning-for-multi-agent-systems/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "prune",
+    "summary": "Which experts should a multi-agent system keep active as a task unfolds?",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Language Model Fingerprinting Requires Rethinking Watermark Teachers",
+    "authors": "Jeongyeon Hwang, Anshul Nasery, Sewoong Oh, and Jungseul Ok",
+    "venue": "ICLR 2027",
+    "url": "https://oppurity12.github.io/blog/2026/near-tie-fingerprinting/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "near",
+    "summary": "We study how a teacher’s choice between nearly tied tokens affects language model fingerprints.",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Action Verification through Conjecture and Refutation for Language Model Agents",
+    "authors": "Minhyeon Oh, Chiyeong Heo, Geonwoo Noh, Hoyoung Kim, Jangwon Son, and Jungseul Ok",
+    "venue": "ICLR 2027",
+    "url": "https://arxiv.org/abs/2611.02950",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "verify",
+    "summary": "An agent proposes what must be true for an action to work, then looks for evidence against it.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Towards Faithful Agentic XAI: A Verification-centric Workflow and an Open-world Benchmark",
+    "authors": "Jaechang Kim, Sunung Mun, Seungjoon Lee, Jaewoong Cho, and Jungseul Ok",
+    "venue": "EACL 2027",
+    "url": "https://arxiv.org/abs/2605.27879",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "verify",
+    "summary": "How can an agent check whether its explanation reflects the model’s actual behavior?",
+    "topics": [
+      "agent",
+      "human"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Proactive Instance Navigation with Comparative Judgment for Ambiguous User Queries",
+    "authors": "Junhyuk Kwon, Seungjoon Lee, Hyejin Park, Kyle Min, and Jungseul Ok",
+    "venue": "NeurIPS 2026 (oral)",
+    "url": "https://tree-jhk.github.io/procompnav/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "map",
+    "summary": "We test how a robot can find the right object while asking people fewer questions about ambiguous requests.",
+    "topics": [
+      "agent",
+      "physical",
+      "human"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "EPIC: Efficient Predicate-Guided Inference-Time Control for Compositional Text-to-Image Generation",
+    "authors": "Sunung Mun, Sunghyun Cho, and Jungseul Ok",
+    "venue": "NeurIPS 2026",
+    "url": "https://arxiv.org/abs/2605.11722",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "We use predicates to check whether generated images satisfy multiple parts of a prompt.",
+    "topics": []
+  },
+  {
+    "id": 50,
+    "title": "Confidence-Gated Transductive Test Generation for Code Reranking",
+    "authors": "Sungjae Lee, Youngsik Yoon, Seockbean Song, Siwei Wang, Wei Chen, and Jungseul Ok",
+    "venue": "EMNLP 2026 Findings",
+    "url": "https://arxiv.org/abs/2609.12489",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "When should a code model generate extra tests to rank candidate programs?",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "AdaBoosting Text Prompts for Vision-Language Models",
+    "authors": "Seokhee Jin*, Changhwan Sung*, Sunung Mun, Hoyoung Kim, and Jungseul Ok",
+    "venue": "ECCV 2026 (spotlight)",
+    "url": "https://sung0503.github.io/TPB/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "We combine prompts that compensate for one another’s classification errors.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Visual Prompt Discovery via Semantic Exploration",
+    "authors": "Jaechang Kim, Yotaro Shimose, Zhao Wang, Kuang-Da Wang, Jungseul Ok, and Shingo Takamatsu",
+    "venue": "ECCV 2026",
+    "url": "https://jaechang.dev/projects/SEVEX/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "How can a search over meanings reveal useful visual prompts?",
+    "topics": []
+  },
+  {
+    "id": 55,
+    "title": "Segment-level Tree Search for Long Meeting Document Summarization",
+    "authors": "Sangwon Ryu, Heejin Do, Jun Seo, Daehui Kim, Yunsu Kim, Gary Geunbae Lee, and Jungseul Ok",
+    "venue": "INTERSPEECH 2026 (oral)",
+    "url": "https://arxiv.org/abs/2606.08445",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "We search over segments to build a summary of a long meeting.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Making Models Unmergeable via Scaling-Sensitive Loss Landscape",
+    "authors": "Minwoo Jang, Hoyoung Kim, Jabin Koo, and Jungseul Ok",
+    "venue": "ICML 2026",
+    "url": "https://pseudope.github.io/Trap2/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "How can the shape of a loss landscape make a model harder to merge with others?",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Federated Variational Preference Alignment with Gumbel-Softmax Prior for Personalized User Preferences",
+    "authors": "Jabin Koo, Hoyoung Kim, Minwoo Jang, and Jungseul Ok",
+    "venue": "ICML 2026",
+    "url": "https://wkqls0829.github.io/fedvpa-gp/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We model differences in user preferences across federated clients.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "LLM Watermark Evasion via Bias Inversion",
+    "authors": "Jeongyeon Hwang, Sangdon Park, and Jungseul Ok",
+    "venue": "ICML 2026",
+    "url": "https://oppurity12.github.io/project_pages/bira/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "near",
+    "summary": "We study how inverting token preferences affects a language model watermark.",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "PaT: Planning-after-Trial for Efficient Test-Time Code Generation",
+    "authors": "Youngsik Yoon, Sungjae Lee, Seockbean Song, Siwei Wang, Wei Chen, and Jungseul Ok",
+    "venue": "ACL 2026 Main (long)",
+    "url": "https://youngsikyoon.github.io/PaT/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "A trial solution informs the plan for the next code generation attempt.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Adaptive Planning for Multi-Attribute Controllable Summarization with Monte Carlo Tree Search",
+    "authors": "Sangwon Ryu, Heejin Do, Yunsu Kim, Gary Lee, and Jungseul Ok",
+    "venue": "ACL 2026 Main (long, oral)",
+    "url": "https://arxiv.org/abs/2509.26435",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "We search for summaries that satisfy several user requirements at once.",
+    "topics": [
+      "agent",
+      "human"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "POS-ISP: Pipeline Optimization at the Sequence Level for Task-aware ISP",
+    "authors": "Jiyun Won, Heemin Yang, Woohyeok Kim, Jungseul Ok, and Sunghyun Cho",
+    "venue": "CVPR Findings 2026",
+    "url": "https://w1jyun.github.io/POS-ISP/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We tune an imaging pipeline over a sequence for the downstream task.",
+    "topics": []
+  },
+  {
+    "id": 66,
+    "title": "ChimeraLoRA: Multi-Head LoRA-Guided Synthetic Datasets",
+    "authors": "Hoyoung Kim, Minwoo Jang, Jabin Koo, Sangdoo Yun, and Jungseul Ok",
+    "venue": "CVPR 2026",
+    "url": "https://arxiv.org/abs/2602.19708",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "Multiple low-rank adapters guide the generation of synthetic training examples.",
+    "topics": []
+  },
+  {
+    "id": 67,
+    "title": "VIRO: Robust and Efficient Neuro-Symbolic Reasoning with Verification for Referring Expression Comprehension",
+    "authors": "Hyejin Park, Junhyuk Kwon, Suha Kwak, and Jungseul Ok",
+    "venue": "CVPR 2026",
+    "url": "https://arxiv.org/abs/2601.12781",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "verify",
+    "summary": "We check reasoning steps that connect a referring expression to a region in an image.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Combinatorial Rising Bandits",
+    "authors": "Seockbean Song, Youngsik Yoon, Siwei Wang, Wei Chen, and Jungseul Ok",
+    "venue": "ICLR 2026",
+    "url": "https://arxiv.org/abs/2412.00798",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "rise",
+    "summary": "How should a learner select sets of options that improve with repeated use?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Experience-based Knowledge Correction for Robust Planning in Minecraft",
+    "authors": "Seungjoon Lee, Suhwan Kim, Minhyeon Oh, Youngsik Yoon, and Jungseul Ok",
+    "venue": "ICLR 2026",
+    "url": "https://sjlee-me.github.io/XENON/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "map",
+    "summary": "An agent uses experience in Minecraft to correct the knowledge behind its plans.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Exploring Iterative Controllable Summarization with Large Language Models",
+    "authors": "Sangwon Ryu, Heejin Do, Daehui Kim, Hwanjo Yu, Dongwoo Kim, Yunsu Kim, Gary Lee, an d Jungseul Ok",
+    "venue": "EACL Findings 2026",
+    "url": "https://arxiv.org/abs/2411.12460",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We study how repeated revisions steer a summary toward requested attributes.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Edge-Aware Image Manipulation via Diffusion Models with a Novel Structure-Preservation Loss",
+    "authors": "Minsu Gong, Nuri Ryu, Jungseul Ok, and Sunghyun Ch o",
+    "venue": "WACV 2026",
+    "url": "https://arxiv.org/abs/2601.16645",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "We use edges to preserve image structure during diffusion-based edits.",
+    "topics": []
+  },
+  {
+    "id": 75,
+    "title": "Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking",
+    "authors": "Junhyuk So, Chiwoong Lee, Shinyoung Lee, Jungseul Ok, and Eunhyeok Park",
+    "venue": "NeurIPS 2025",
+    "url": "https://neurips.cc/virtual/2025/poster/118955",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "We evaluate adaptive action chunks on simulated and real robots performing manipulation tasks.",
+    "topics": [
+      "physical",
+      "foundations"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Influence Functions for Edge Edits in Non-Convex Graph Neural Networks",
+    "authors": "Jaeseung Heo, Kyeongheung Yun, Seokwon Yoon, MoonJeong Park, Jungseul Ok, and Dongwoo Kim",
+    "venue": "NeurIPS 2025",
+    "url": "https://arxiv.org/abs/2506.04694",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "How does editing a graph edge affect the predictions of a graph neural network?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "CoPL: Collaborative Preference Learning for Personalizing LLMs",
+    "authors": "Youngbin Choi, Seunghyuk Cho, Minjong Lee, MoonJeong Park, Yesong Ko, Jungseul Ok, and Dongwoo Kim",
+    "venue": "EMNLP 2025 Main (long)",
+    "url": "https://arxiv.org/abs/2503.01658",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We use shared preference information to adapt a language model to individuals.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "MiLQ: Benchmarking IR Models for Bilingual Web Search with Mixed Language Queries",
+    "authors": "Jonghwi Kim, Deokhyung Kang, Seonjeong Hwang, Yunsu Kim, Jungseul Ok, and Gary Lee",
+    "venue": "EMNLP 2025 Main (short)",
+    "url": "https://arxiv.org/abs/2505.16631",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "How well do retrieval models handle queries written in two languages?",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Retrieval-Augmented Generation with Estimation of Source Reliability",
+    "authors": "Jeongyeon Hwang, Junyoung Park, Hyejin Park, Dongwoo Kim, Sangdon Park, and Jungseul Ok",
+    "venue": "EMNLP 2025 Main (long)",
+    "url": "https://arxiv.org/abs/2410.22954",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "We estimate source reliability when generating answers from retrieved documents.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Self-Training Large Language Models with Confident Reasoning",
+    "authors": "Hyosoon Jang, Yunhui Jang, Sungjae Lee, Jungseul Ok, and Sungsoo Ahn",
+    "venue": "EMNLP 2025 Findings (long)",
+    "url": "https://arxiv.org/abs/2505.17454",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "We examine which reasoning traces a model should reuse for training.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Efficient Latent Semantic Clustering for Scaling Test-Time Computation of LLMs",
+    "authors": "Sungjae Lee, Hoyoung Kim, Jeongyeon Hwang, Eunhyeok Park, and Jungseul Ok",
+    "venue": "EMNLP 2025 Findings (long)",
+    "url": "https://arxiv.org/abs/2506.00344",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We group candidate solutions by meaning to allocate inference computation.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Addressing Attribute Leakage in Text Embeddings for Image Editing with Diffusion Models",
+    "authors": "Sunung Mun, Jinhwan Nam, Sunghyun Cho, and Jungseul Ok",
+    "venue": "ICCV 2025",
+    "url": "https://mtablo.github.io/ALE_Edit_page/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "How can an image editor change one attribute without changing others?",
+    "topics": []
+  },
+  {
+    "id": 87,
+    "title": "Delving into Instance-Dependent Label Noise in Graph Data: A Comprehensive Study and Benchmark",
+    "authors": "Suyeon Kim, SeongKu Kang, Dongwoo Kim, Jungseul Ok, and Hwanjo Yu",
+    "venue": "KDD 2025 Datasets and Benchmarks Track",
+    "url": "https://www.arxiv.org/abs/2506.12468",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We benchmark graph learning when label errors depend on individual examples.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "Comparison-based Active Preference Learning for Multi-dimensional Personalization",
+    "authors": "Minhyeon Oh, Seungjoon Lee, and Jungseul Ok",
+    "venue": "ACL 2025 Main (long, oral: 2.6%)",
+    "url": "https://arxiv.org/abs/2411.00524",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "near",
+    "summary": "We use comparisons to learn which combinations of attributes a person prefers.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Semantic Exploration with Adaptive Gating for Efficient Problem Solving with Language Models",
+    "authors": "Sungjae Lee, Hyejin Park, Jaechang Kim, and Jungseul Ok",
+    "venue": "ACL 2025 Main (long, oral: 2.6%)",
+    "url": "https://sjaelee25.github.io/seag/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "tree",
+    "summary": "We adapt when to explore a different line of reasoning.",
+    "topics": [
+      "agent"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients",
+    "authors": "Jabin Koo, Minwoo Jang, and Jungseul Ok",
+    "venue": "ACL 2025 Main (long, oral: 2.6%)",
+    "url": "https://arxiv.org/abs/2410.22815",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We study low-rank adaptation across clients with different resources and data.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "DeRAGEC: Denoising Named Entity Candidates with Synthetic Rationale for ASR Error Correction",
+    "authors": "Solee Im, Wonjun Lee, Jinmyeong An, Yunsu Kim, Jungseul Ok, and Gary Lee",
+    "venue": "ACL 2025 Findings (short)",
+    "url": "https://aclanthology.org/2025.findings-acl.786/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "wave",
+    "summary": "We use synthetic explanations to correct names in speech transcripts.",
+    "topics": []
+  },
+  {
+    "id": 94,
+    "title": "Enhancing Ligand Validity and Affinity in Structure-Based Drug Design with Multi-Reward Optimization",
+    "authors": "Seungbeom Lee*, Munsun Jo*, Jungseul Ok, and Dongwoo Kim",
+    "venue": "ICML, 2025",
+    "url": "https://icml.cc/virtual/2025/poster/44456",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We study the trade-off between validity and affinity in molecular generation.",
+    "topics": []
+  },
+  {
+    "id": 96,
+    "title": "Toward Affective Empathy via Personalized Analogy Generation: A Case Study on Microaggression",
+    "authors": "Hyojin Ju, Jungeun Lee, Seungwon Yang, Jungseul Ok, Inseok Hwang",
+    "venue": "CHI 2025",
+    "url": "https://hyojinju.com/files/papers/chi25b-sub9551-cam-i16.pdf",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "Can a personalized analogy help a reader understand another person’s experience?",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Bridging the Gap between Expert and Language Models: Concept-guided Chess Commentary Generation and Evaluation",
+    "authors": "Jaechang Kim, Jinmin Goh, Inseok Hwang, Jaewoong Cho, Jungseul Ok",
+    "venue": "NAACL 2025 Main (long)",
+    "url": "https://arxiv.org/abs/2410.20811",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "We use chess concepts to connect expert analysis with generated commentary.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Revisiting Early Detection of Sexual Predators via Turn-level Optimization",
+    "authors": "Jinmyeong An, Sangwon Ryu, Heejin Do, Yunsu Kim, Jungseul Ok, Gary Geunbae Lee",
+    "venue": "NAACL 2025 Main (long)",
+    "url": "https://aclanthology.org/2025.naacl-long.241.pdf",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "We evaluate how early a system can flag harmful behavior in a conversation.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "DyPCL: Dynamic Phoneme-level Contrastive Learning for Dysarthric Speech Recognition",
+    "authors": "Wonjun Lee*, Solee Im*, Heejin Do, Yunsu Kim, Jungseul Ok, and Gary Lee",
+    "venue": "NAACL 2025 Main (long)",
+    "url": "https://arxiv.org/abs/2501.19010",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "wave",
+    "summary": "We compare phonemes to improve recognition of dysarthric speech.",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 102,
+    "title": "An Investigation Into Explainable Audio Hate Speech Detection",
+    "authors": "Jinmyeong An, Wonjun Lee, Yejin Jeon, Jungseul Ok, Yunsu Kim, a nd Gary Geunbae Lee",
+    "venue": "SIGDIAL 2024",
+    "url": "https://arxiv.org/abs/2408.06065",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "wave",
+    "summary": "Which parts of a recording support a hate speech prediction?",
+    "topics": [
+      "human"
+    ]
+  },
+  {
+    "id": 103,
+    "title": "MemBN: Robust Test-Time Adaptation via Batch Norm with Statistics Memory",
+    "authors": "Juwon Kang, Nayeong Kim, Jungseul Ok, and Suha Kwak",
+    "venue": "ECCV 2024",
+    "url": "https://cvlab.postech.ac.kr/research/MemBN/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "We retain past normalization statistics to adapt a model at test time.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Key-Element-Informed sLLM Tuning for Document Summarization",
+    "authors": "Sangwon Ryu, Heejin Do, Yunsu Kim, Gary Geunbae Lee, and Jungseul Ok",
+    "venue": "INTERSPEECH 2024",
+    "url": "https://arxiv.org/abs/2406.04625",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We guide a small language model with key elements of a document.",
+    "topics": []
+  },
+  {
+    "id": 106,
+    "title": "Multi-Dimensional Optimization for Text Summarization via Reinforcement Learning",
+    "authors": "Sangwon Ryu*, Heejin Do*, Yunsu Kim, Gary Geunbae Lee, and Jungseul Ok",
+    "venue": "ACL 2024 Main (long)",
+    "url": "https://aclanthology.org/2024.acl-long.319/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "We use reinforcement learning to balance several measures of summary quality.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Active Label Correction for Semantic Segmentation with Foundation Models",
+    "authors": "Hoyoung Kim, Sehyun Hwang, Suha Kwak, and Jungseul Ok",
+    "venue": "ICML 2024",
+    "url": "https://cskhy16.github.io/alc/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "Which segmentation labels should a human correct first?",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Breadth-First Exploration in Adaptive Grid-based Reinforcement Learning",
+    "authors": "Youngsik Yoon, Gangbok Lee, Sungsoo Ahn, and Jungseul Ok",
+    "venue": "ICML 2024",
+    "url": "https://youngsikyoon.github.io/BEAG/",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "map",
+    "summary": "We test breadth-first exploration on AntMaze and Reacher3D in MuJoCo.",
+    "topics": [
+      "agent",
+      "physical",
+      "foundations"
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Improving Robustness to Multiple Spurious Correlations by Multi-Objective Optimization",
+    "authors": "Nayeong Kim, Juwon Kang, Sungsoo Ahn, Jungseul Ok, and Suha Kwak",
+    "venue": "ICML 2024",
+    "url": "https://openreview.net/pdf/9f78a2f076c28d47f30480231e6908378b569466.pdf",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We balance several objectives to reduce reliance on spurious correlations.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Few-shot Unlearning",
+    "authors": "Youngsik Yoon*, Jinhwan Nam*, Hyojeong Yun, Jaeho Lee, Dongwoo Kim, and Jungseul Ok",
+    "venue": "IEEE Symposium on Security and Privacy (S&P) 2024",
+    "url": "https://www.computer.org/csdl/proceedings-article/sp/2024/313000a243/1WPcZ1XOZMI",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "How much can a model forget with only a few examples?",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 114,
+    "title": "MedBN: Robust Test Time Adaptation against Malicious Test Samples",
+    "authors": "Hyejin Park*, Jeongyeon Hwang*, Sunung Mun, Sangdon Park, Jungseul Ok",
+    "venue": "CVPR 2024",
+    "url": "https://hyejin-s.github.io/medbn",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "We study how to stabilize test-time normalization under malicious inputs.",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 115,
+    "title": "CLIPtone: Unsupervised Learning for Text-based Image Tone Adjustment",
+    "authors": "Hyeongmin Lee, Kyoungkook Kang, Jungseul Ok, and Sunghyun Cho",
+    "venue": "CVPR 2024",
+    "url": "https://arxiv.org/abs/2404.01123",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "We use text to guide changes in the color and tone of a photograph.",
+    "topics": []
+  },
+  {
+    "id": 117,
+    "title": "Active Learning for Semantic Segmentation with Multi-class Label Query",
+    "authors": "Sehyun Hwang, Sohyun Lee, Hoyoung Kim, Minhyeon Oh, Jungseul Ok, and Suha Kwak",
+    "venue": "NeurIPS 2023",
+    "url": "https://openreview.net/forum?id=znudaK78u8",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "Can a single query collect labels for multiple classes in a region?",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Adaptive Superpixel for Active Learning in Semantic Segmentation",
+    "authors": "Hoyoung Kim, Minhyeon Oh, Sehyun Hwang, Suha Kwak, and Jungseul Ok",
+    "venue": "ICCV 2023",
+    "url": "https://arxiv.org/abs/2303.16817",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "grid",
+    "summary": "We adapt the regions presented to annotators for semantic segmentation.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Leveraging Proxy of Training Data for Test-Time Adaptation",
+    "authors": "Juwon Kang, Nayeong Kim, Donghyeon Kwon, Jungseul Ok, and Suha Kwak",
+    "venue": "ICML 2023",
+    "url": "https://openreview.net/forum?id=VVGNInOAm9",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We adapt a model at test time using a proxy for the original training data.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Activity-informed Industrial Audio Anomaly Detection via Source Separation",
+    "authors": "Jaechang Kim, Yunjoo Lee, Hyun Mi Cho, Dong Woo Kim, Chi Hoon Song, and Jungseul Ok",
+    "venue": "ICASSP 2023",
+    "url": "https://ieeexplore.ieee.org/document/10095113",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "wave",
+    "summary": "We separate sound sources to identify unusual machine activity.",
+    "topics": []
+  },
+  {
+    "id": 123,
+    "title": "Efficient Scheduling of Data Augmentation for Deep Reinforcement Learning",
+    "authors": "Byungchan Ko and Jungseul Ok",
+    "venue": "NeurIPS 2022",
+    "url": "https://arxiv.org/abs/2102.08581",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "When during policy training should we apply data augmentation?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Towards Sequence-Level Training for Visual Tracking",
+    "authors": "Minji Kim, Seungkwan Lee, Jungseul Ok, Bohyung Han, and Minsu Cho",
+    "venue": "ECCV 2022",
+    "url": "https://arxiv.org/abs/2208.05810",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We train a tracker on sequences of frames to account for errors over time.",
+    "topics": []
+  },
+  {
+    "id": 126,
+    "title": "Combating Label Distribution Shift for Active Domain Adaptation",
+    "authors": "Sehyun Hwang, Sohyun Lee, Sungyeon Kim, Jungseul Ok, and Suha Kwak",
+    "venue": "ECCV 2022",
+    "url": "https://arxiv.org/abs/2208.06604",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We choose examples to label when class frequencies shift across domains.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 128,
+    "title": "MetaSSD: Meta-Learned Self-Supervised Detection",
+    "authors": "Moon Jeong Park, Jungseul Ok, Yo-Seb Jeon, and Dongwoo Kim",
+    "venue": "ISIT 2022",
+    "url": "https://arxiv.org/abs/2205.15271",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "We study how a detector can learn its own supervision across tasks.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 130,
+    "title": "Learning Continuous Representation of Audio for Arbitrary Scale Super-Resolution",
+    "authors": "Jaechang Kim*, Yunjoo Lee*, Seunghoon Hong, and Jungseul Ok",
+    "venue": "ICASSP 2022",
+    "url": "https://arxiv.org/abs/2111.00195",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "wave",
+    "summary": "A continuous representation lets us sample audio at different resolutions.",
+    "topics": []
+  },
+  {
+    "id": 131,
+    "title": "Robust Deep Learning from Crowds with Belief Propagation",
+    "authors": "Hoyoung Kim*, Seung Hyuk Cho*, Dongwoo Kim, and Jungseul Ok",
+    "venue": "AISTATS 2022",
+    "url": "https://arxiv.org/abs/2111.00734",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We combine labels from multiple annotators using belief propagation.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Multi-armed Bandit Algorithm against Strategic Replication",
+    "authors": "Suho Shin, Seungjoon Lee, and Jungseul Ok",
+    "venue": "AISTATS 2022",
+    "url": "https://arxiv.org/abs/2110.12160",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "rise",
+    "summary": "What happens when a participant submits copies of the same bandit arm?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Power of Bonus in Pricing for Crowdsourcing",
+    "authors": "Suho Shin, Hoyong Choi, Yung Yi, and Jungseul Ok",
+    "venue": "ACM SIGMETRICS 2022",
+    "url": "https://arxiv.org/abs/1804.03178",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "bars",
+    "summary": "How should a requester set bonuses for crowd workers?",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 136,
+    "title": "Gradient Inversion with Generative Image Prior",
+    "authors": "Jaechang Kim*, Jinwoo Jeon*, Kangwook Lee, Sewoong Oh, and Jungseul Ok",
+    "venue": "NeurIPS 2021 (also ICML-FL 2021)",
+    "url": "https://arxiv.org/abs/2110.14962",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We examine how an image prior affects reconstruction from gradients.",
+    "topics": [
+      "security"
+    ]
+  },
+  {
+    "id": 138,
+    "title": "Transfer Learning in Bandits with Latent Continuity",
+    "authors": "Hyejin Park, Seiyun Shin, Kwang-Sung Jun, and Jungseul Ok",
+    "venue": "ISIT 2021",
+    "url": "https://arxiv.org/abs/2102.02472",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "We transfer information between bandit tasks that share latent structure.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 140,
+    "title": "Iterative Learning of Graph Connectivity from Partially-Observed Cascade Samples",
+    "authors": "Jiin Woo, Jungseul Ok, and Yung Yi",
+    "venue": "ACM MobiHoc 2020",
+    "url": "https://dl.acm.org/doi/10.1145/3397166.3409130",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "Can we recover network connections from incomplete observations of cascades?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 141,
+    "title": "Iterative Bayesian Learning for Crowdsourced Regression",
+    "authors": "Jungseul Ok, Sewoong Oh, Yunhun Jang, Jinwoo Shin, and Yung Yi",
+    "venue": "AISTATS 2019",
+    "url": "https://arxiv.org/abs/1702.08840",
+    "extra": [
+      [
+        "code",
+        "https://www.dropbox.com/s/24raqkxvauywkex/crowd_regression_code.zip?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We combine workers’ numerical estimates using iterative Bayesian updates.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 143,
+    "title": "Exploration in Structured Reinforcement Learning",
+    "authors": "Jungseul Ok, Alexandre Proutiere, and Damianos Tranos",
+    "venue": "NeurIPS 2018 (oral presentation)",
+    "url": "https://arxiv.org/abs/1806.00775",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/cor0s4md43kl65i/nips_oral_final.pdf?dl=0"
+      ],
+      [
+        "poster",
+        "https://www.dropbox.com/s/rmus8kequwhp9al/nips_poster.pdf?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "map",
+    "summary": "How can an agent exploit structure shared across states while exploring?",
+    "topics": [
+      "agent",
+      "foundations"
+    ]
+  },
+  {
+    "id": 144,
+    "title": "Combinatorial Pure Exploration with Continuous and Separable Reward Functions and Its Applications",
+    "authors": "Weiran Huang, Jungseul Ok, Liang Li, Wei Chen",
+    "venue": "IJCAI 2018",
+    "url": "https://arxiv.org/abs/1805.01685",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "rise",
+    "summary": "We study how to identify the best combination of options with limited samples.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 146,
+    "title": "Collaborative Clustering: Sample complexity and Efficient Algorithms",
+    "authors": "Jungseul Ok, Se-Young Yun, Alexandre Proutiere, and Rami Mochaourab",
+    "venue": "ALT 2017",
+    "url": "https://www.dropbox.com/s/n3zc3ap6nlpvzbn/ALT2017_collaborative_clustering.pdf?dl=0",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "scatter",
+    "summary": "How many observations are needed to cluster items collaboratively?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 147,
+    "title": "Incentivizing Strategic Users for Social Diffusion: Quantity or Quality?",
+    "authors": "Jungseul Ok, Jinwoo Shin, and Yung Yi",
+    "venue": "IEEE INFOCOM 2017",
+    "url": "https://www.dropbox.com/s/1hchm3oz01fk3il/INFOCOM17_Incentive_full.pdf?dl=0",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/ug29nf6nnhndmy9/INFOCOM17_Incentive_slide.pdf?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "Which users should receive incentives to spread information through a network?",
+    "topics": []
+  },
+  {
+    "id": 149,
+    "title": "Optimality of Belief Propagation for Crowdsourced Classification",
+    "authors": "Jungseul Ok, Sewoong Oh, Jinwoo Shin and Yung Yi",
+    "venue": "ICML 2016",
+    "url": "https://www.dropbox.com/s/boolpbvjibzig1j/ICML16_Crowdsourcing_BP.pdf?dl=0",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/kvir6e24ux1f5rh/ICML16_Crowdsourcing_BP_slide_Jungseul.pdf?dl=0"
+      ],
+      [
+        "supp",
+        "https://www.dropbox.com/s/ontgd069nkzoo2b/ICML16_Crowdsourcing_BP_supp.pdf?dl=0"
+      ],
+      [
+        "code",
+        "https://www.dropbox.com/s/cdmuzm7da0j5r83/icml2016_crwd_clsf_code.zip?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "When does belief propagation make optimal use of crowd labels?",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 150,
+    "title": "On the Progressive Spread over Strategic Diffusion: Asymptotic and Computation",
+    "authors": "Jungseul Ok, Jinwoo Shin, and Yung Yi",
+    "venue": "IEEE INFOCOM 2015 (Bronze Prize, 21st Samsung Humantech Thesis, Samsung Electronics, 2014)",
+    "url": "https://www.dropbox.com/s/mx2yd00g8ylaavo/INFOCOM15_Progressive_ieee.pdf?dl=0",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/1jncym1x3i8dlqf/INFOCOM15_Progressive_slide_Jungseul.pdf?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "We study the speed and computational cost of diffusion with strategic users.",
+    "topics": []
+  },
+  {
+    "id": 152,
+    "title": "On Maximizing the Diffusion Speed in Social Networks: Impact of Random Seeding and Clustering",
+    "authors": "Jungseul Ok, Youngmi Jin, Jinwoo Shin and Yung Yi",
+    "venue": "ACM SIGMETRICS 2014",
+    "url": "https://www.dropbox.com/s/nt0jpqjiup6unnp/Sigmetrics14_SpeedMax.pdf?dl=0",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/ndza54gdhfdgtcx/Sigmetrics14_SpeedMax_slide_Jungseul.pdf?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "How do random starting points and clusters affect the speed of diffusion?",
+    "topics": []
+  },
+  {
+    "id": 153,
+    "title": "Optimal Rate Sampling in 802.11 Systems",
+    "authors": "Richard Combes, Alexandre Proutiere, Donggyu Yun, Jungseul Ok, and Yung Yi",
+    "venue": "IEEE INFOCOM 2014",
+    "url": "https://www.dropbox.com/s/i6m5jeb5qvfn8kt/INFOCOM14_Optimal_Rate_ieee.pdf?dl=0",
+    "extra": [
+      [
+        "code",
+        "https://sites.google.com/view/jungseulok/g-ors"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "curve",
+    "summary": "We study how a wireless device should sample transmission rates.",
+    "topics": []
+  },
+  {
+    "id": 155,
+    "title": "On the Impact of Global Information on Diffusion of Innovations over Social Networks",
+    "authors": "Youngmi Jin, Jungseul Ok, Yung Yi, and Jinwoo Shin",
+    "venue": "NetSciCom@IEEE INFOCOM 2013",
+    "url": "https://www.dropbox.com/s/eg193749ry5bzc1/NetSciCom13_Global.pdf?dl=0",
+    "extra": [],
+    "kind": "Conference",
+    "fig": "graph",
+    "summary": "How does access to global information change adoption across a social network?",
+    "topics": []
+  },
+  {
+    "id": 156,
+    "title": "Development and Implementation of Break Falling System for a Biped Robot",
+    "authors": "Seungje Woo, Sung G. Lee, Jungseul Ok, and Jong-Hwan Kim",
+    "venue": "RiTA 2012",
+    "url": "https://www.dropbox.com/s/s129nevpd4278r7/RiTA12_Break_Fall.pdf?dl=0",
+    "extra": [
+      [
+        "demo",
+        "https://www.dropbox.com/s/fw5btfj20ypbtdd/Break_fall.wmv?dl=0"
+      ]
+    ],
+    "kind": "Conference",
+    "fig": "flow",
+    "summary": "We test how a biped robot can break a fall after a push from behind.",
+    "topics": [
+      "physical"
+    ]
+  },
+  {
+    "id": 161,
+    "title": "Active Prompt Learning with Vision-Language Model Priors",
+    "authors": "Hoyoung Kim, Seokhee Jin, Changhwan Sung, Jaechang Kim, and Jungseul Ok",
+    "venue": "TMLR 2025",
+    "url": "https://github.com/ml-postech/active-prompt-learning",
+    "extra": [],
+    "kind": "Journal",
+    "fig": "scatter",
+    "summary": "A vision-language model guides the choice of examples for prompt learning.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 163,
+    "title": "Enhancing Cost Efficiency in Active Learning with Candidate Set Query",
+    "authors": "Yeho Gwon, Sehyun Hwang, Hoyoung Kim, Jungseul Ok, and Suha Kwak",
+    "venue": "TMLR 2025",
+    "url": "https://openreview.net/forum?id=LhHxl30xQ1",
+    "extra": [],
+    "kind": "Journal",
+    "fig": "bars",
+    "summary": "We study the cost of asking annotators to choose from a set of possible labels.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 164,
+    "title": "Transfer Learning in Bandits with Latent Continuity",
+    "authors": "Hyejin Park, Seiyun Shin, Kwang-Sung Jun, and Jungseul Ok",
+    "venue": "IEEE Transactions on Information Theory, Aug 2024",
+    "url": "https://ieeexplore.ieee.org/document/10633753",
+    "extra": [],
+    "kind": "Journal",
+    "fig": "curve",
+    "summary": "We study when hidden continuity allows information to transfer across bandit tasks.",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 166,
+    "title": "Optimal Clustering from Noisy Binary Feedback",
+    "authors": "Kaito Ariu, Jungseul Ok, Alexandre Proutiere, and Seyoung Yun",
+    "venue": "Machine Learning, 2024.",
+    "url": "https://link.springer.com/article/10.1007/s10994-024-06532-z",
+    "extra": [],
+    "kind": "Journal",
+    "fig": "scatter",
+    "summary": "How well can we cluster items from noisy yes-or-no comparisons?",
+    "topics": [
+      "foundations"
+    ]
+  },
+  {
+    "id": 167,
+    "title": "Optimal Rate Sampling in 802.11 systems: Theory, Design, and Implementation",
+    "authors": "Richard Combes, Jungseul Ok, Alexandre Proutiere, Donggyu Yun, and Yung Yi",
+    "venue": "IEEE Transactions on Mobile Computing, vol 18, no. 5, pp. 1145-1158, May 2019, doi: 10.1109/TMC.2018.2854758.",
+    "url": "https://ieeexplore.ieee.org/document/8409322",
+    "extra": [
+      [
+        "code",
+        "https://sites.google.com/view/jungseulok/g-ors"
+      ]
+    ],
+    "kind": "Journal",
+    "fig": "curve",
+    "summary": "We design and evaluate a sampling strategy for wireless transmission rates.",
+    "topics": []
+  },
+  {
+    "id": 168,
+    "title": "Optimal Inference in Crowdsourced Classification via Belief Propagation",
+    "authors": "Jungseul Ok, Sewoong Oh, Jinwoo Shin, and Yung Yi",
+    "venue": "IEEE Transactions on Information Theory, vol. 64, no. 9, pp. 6127-6138, 2018",
+    "url": "https://arxiv.org/abs/1602.03619",
+    "extra": [],
+    "kind": "Journal",
+    "fig": "graph",
+    "summary": "We infer class labels from crowd responses by passing messages on a graph.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 169,
+    "title": "On Maximizing Diffusion Speed over Social Network with Strategic Users",
+    "authors": "Jungseul Ok, Youngmi Jin, Jinwoo Shin, and Yung Yi",
+    "venue": "IEEE/ACM Transactions of Networking, vol. 24, no. 6, pp. 3798-3811, Dec 2016, doi:10.1109/TNET.2016.2556719",
+    "url": "https://www.dropbox.com/s/h42by8tiowvjwaf/ToN16_SpeedMax_ieee.pdf?dl=0",
+    "extra": [
+      [
+        "supp",
+        "https://www.dropbox.com/s/c31pr62wze3jt4a/ToN16_SpeedMax_supp.pdf?dl=0"
+      ]
+    ],
+    "kind": "Journal",
+    "fig": "graph",
+    "summary": "How can information spread faster when users make strategic choices?",
+    "topics": []
+  },
+  {
+    "id": 170,
+    "title": "Embedding of Virtual Network Requests over Static Wireless Multihop Networks",
+    "authors": "Donggyu Yun, Jungseul Ok, Bongjhin Shin, Soobum Park, and Yung Yi",
+    "venue": "Elsevier Computer Networks, vol.57, no.5, pp.1139-1152 , 2013.",
+    "url": "https://www.dropbox.com/s/322qq8wxhugy80w/Embedding_of_Virtual_Network_Requests_over_Static_wireless_Multihop_Networks.pdf?dl=0",
+    "extra": [
+      [
+        "code",
+        "https://www.dropbox.com/s/0sv96xrj921c8kn/WEM.tar.gz?dl=0"
+      ]
+    ],
+    "kind": "Journal",
+    "fig": "graph",
+    "summary": "We study how to map a virtual network onto a physical wireless network.",
+    "topics": []
+  },
+  {
+    "id": 175,
+    "title": "Optimality of Belief Propagation for Crowdsourced Classification",
+    "authors": "Jungseul Ok, Sewoong Oh, Jinwoo Shin, and Yung Yi",
+    "venue": "CrowdML@NIPS, 2016",
+    "url": "https://www.dropbox.com/s/boolpbvjibzig1j/ICML16_Crowdsourcing_BP.pdf?dl=0",
+    "extra": [
+      [
+        "slide",
+        "https://www.dropbox.com/s/kvir6e24ux1f5rh/ICML16_Crowdsourcing_BP_slide_Jungseul.pdf?dl=0"
+      ],
+      [
+        "supp",
+        "https://www.dropbox.com/s/ontgd069nkzoo2b/ICML16_Crowdsourcing_BP_supp.pdf?dl=0"
+      ],
+      [
+        "code",
+        "https://www.dropbox.com/s/cdmuzm7da0j5r83/icml2016_crwd_clsf_code.zip?dl=0"
+      ]
+    ],
+    "kind": "Invited",
+    "fig": "graph",
+    "summary": "We examine when message passing yields optimal crowd classifications.",
+    "topics": [
+      "human",
+      "foundations"
+    ]
+  },
+  {
+    "id": 177,
+    "title": "Influence Maximization over Strategic Diffusion in Social Networks",
+    "authors": "Jungseul Ok, Youngmi Jin, Jaeyoung Choi, Jinwoo Shin, and Yung Yi",
+    "venue": "IEEE CISS, 2014 (invited paper)",
+    "url": "https://www.dropbox.com/s/w1gik2l8xd147zr/CISS14_Influence.pdf?dl=0",
+    "extra": [],
+    "kind": "Invited",
+    "fig": "graph",
+    "summary": "Which initial users maximize influence when adoption decisions are strategic?",
+    "topics": []
+  }
+]

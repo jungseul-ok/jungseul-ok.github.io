@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jungseul Ok · POSTECH</title>
+<meta name="description" content="Jungseul Ok, Associate Professor at POSTECH. Research on reliable and efficient AI agents, robotics, AI security and privacy, and human-centered AI.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#20242b;background:white;font:15px/1.46 "Lato","Helvetica Neue",Arial,sans-serif}
+main{width:min(842px,92%);margin:auto;padding:44px 0 72px}
+a,button{color:#145eac;text-decoration:none}a:hover,button:hover{color:#ae5018;text-decoration:underline}
+button,input{font:inherit}button{cursor:pointer;background:none;border:0;padding:0}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:400;color:#14191e}h1{font-size:34px;line-height:1.2;letter-spacing:-.8px}
+header{text-align:center}header p{margin:9px 0 12px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 11px}nav span{color:#9ca6af}
+section{margin-top:32px}h2{font-size:23px;line-height:1.3;letter-spacing:-.35px}
+#introduction p{margin:9px 0}#introduction strong{font-weight:600}
+.top,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top{border-bottom:1px solid #dce2e7;padding-bottom:9px}
+#count{font-size:14px;color:#697480;margin-left:6px;letter-spacing:0}
+input[type=search]{width:202px;max-width:100%;border:1px solid #ccd4dc;border-radius:4px;padding:5px 9px;font-size:14px;color:inherit;background:white}
+.tools{justify-content:flex-start;gap:5px 18px;margin-top:11px;font-size:14px}
+[aria-pressed=true]{color:#171c23;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+article{display:grid;grid-template-columns:23% 1fr;gap:4%;align-items:center;padding:22px 0;scroll-margin:14px}
+article+article{border-top:1px solid #edf0f3}
+h3{font-size:16px;line-height:1.32;margin-bottom:4px}
+.authors,.venue,.links{font-size:14px;line-height:1.4}
+.venue{margin:2px 0}.links a{margin-right:12px}.summary{margin-top:7px}
+svg{display:block;width:100%;overflow:visible}
+figure{margin:0}figure label{display:flex;align-items:center;gap:6px;font-size:12px;justify-content:center;color:#495564}input[type=range]{width:54%;accent-color:#2363ae}
+figcaption{font-size:11px;text-align:center;color:#5c6973}output{min-width:43px}
+details{padding:14px 0;border-top:1px solid #dce2e7}summary{cursor:pointer;font-size:18px}
+details h3{margin:16px 0 6px}ul{margin:0;padding-left:20px}footer{margin-top:25px;font-size:14px}
+[hidden]{display:none!important}#empty{padding:24px 0}
+@media(max-width:640px){main{padding-top:26px;width:90%}h1{font-size:30px}header p{font-size:14px}nav{gap:4px 7px}
+section{margin-top:26px}.top input{width:100%}article{display:flex;flex-direction:column;gap:12px;align-items:stretch}figure{width:165px;align-self:center}.tools{gap:6px 14px}h3{font-size:17px}}
+header.with-photo{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:24px;align-items:center}
+#photo{cursor:zoom-in}
+#photo img,#photo-view img{display:block;width:100%;height:auto}
+#photo-view{background:transparent;border:0;padding:0;max-width:94vw;max-height:94vh}
+#photo-view::backdrop{background:#111c}
+#photo-view button{display:block;cursor:zoom-out}
+#photo-view img{max-height:94vh;object-fit:contain}
+@media(max-width:720px){header.with-photo{grid-template-columns:1fr;gap:18px}#photo{width:min(100%,380px);margin:auto}}
+</style></head>
+<body id="top"><main>
+<header><div><h1>Jungseul Ok</h1>
+<p>Associate Professor, <a href="https://cse.postech.ac.kr/">Department of Computer Science and Engineering</a> and <a href="https://ai.postech.ac.kr/">Graduate School of AI</a><br>POSTECH, Pohang, Republic of Korea</p>
+<p>first_name at postech dot ac dot kr</p>
+<nav><a href="https://www.dropbox.com/s/z8pfnm6wzb0r8rb/JungseulOk_CV.pdf?dl=0">CV</a><span>/</span><a href="https://scholar.google.com/citations?user=KWG3UUMAAAAJ">Google Scholar</a><span>/</span><a href="#people">Team</a><span>/</span><a href="#opportunities">Opportunities</a></nav>
+</div>
+<button id="photo" hidden type="button" aria-label="Enlarge the group photo"><img alt="Jungseul Ok and the research group under cherry blossoms"></button>
+</header>
+<dialog id="photo-view" aria-label="Research group photo"><button type="button" aria-label="Close photo"><img alt="Jungseul Ok and the research group under cherry blossoms"></button></dialog>
+<section id="introduction"><h2>Introduction</h2>
+<p>At POSTECH, I have served as co-PI of the <a href="https://ml-postech.github.io/">Machine Learning Lab</a> since 2019 and lead PI of the Zero-Trust AI Research Center since 2025. I received my Ph.D. in Electrical Engineering from KAIST in 2016. I then held postdoctoral positions at KAIST, KTH, UIUC and the University of Washington.</p>
+<p>My research focuses on <strong>reliable and efficient AI agents</strong>. I am particularly interested in how agents reason and plan, and how robots can put those plans into action under limited computing and energy budgets.</p>
+<p><strong>Agentic AI.</strong> I study how agents explore unfamiliar environments, reason about possible outcomes and revise their plans as they act.</p>
+<p><strong>Physical AI.</strong> I study how robots can turn plans into executable code and reuse that code to reduce computation and energy use.</p>
+<p><strong>AI Security &amp; Privacy.</strong> I work on watermarking and model fingerprinting to trace the origins of data and models, and on machine unlearning to remove the influence of training data.</p>
+<p><strong>Human-Centered AI.</strong> I study how agents infer what people intend through interaction and adapt to individual preferences.</p>
+</section>
+<section id="opportunities"><h2>Opportunities</h2>
+<p style="margin-top:9px">I welcome research collaborations and inquiries about postdoctoral positions.</p>
+<p style="margin-top:9px">If you are interested in an internship or graduate study in my group, please include a brief introduction and a research proposal outlining the questions you would like to pursue over the next few years and how you plan to approach them.</p>
+</section>
+<section id="publications"><div class="top"><h2>Publications <span id="count" aria-live="polite"></span></h2><input type="search" placeholder="Search papers or authors" aria-label="Search papers, authors or venues"></div>
+<div class="tools" role="group" aria-label="Filter by topic">%%BUTTONS%%</div>
+<div class="tools" role="group" aria-label="Filter by year">%%YEARS%%</div>
+<p hidden id="empty">No matching papers. <button type="button">Clear filters</button></p>
+<div id="papers">%%PAPERS%%</div></section>
+<section id="people">%%PROFILE%%</section>
+<footer><a href="#top">Back to top ↑</a></footer>
+</main>
+<script>
+const photo=document.querySelector('#photo');
+const viewer=document.querySelector('#photo-view');
+const picture=photo.querySelector('img');
+picture.onload=()=>{
+  photo.hidden=false;
+  photo.closest('header').classList.add('with-photo');
+};
+picture.src='%%PHOTO%%';
+photo.onclick=()=>{
+  viewer.querySelector('img').src=picture.src;
+  viewer.showModal();
+};
+viewer.onclick=()=>viewer.close();
+
+const papers = [...document.querySelectorAll('article')];
+const search = document.querySelector('input[type=search]');
+const filters = [...document.querySelectorAll('.tools button')];
+let topic = '', year = '';
+function update(){
+  for(const b of filters){
+    const selected = 'topic' in b.dataset ? b.dataset.topic===topic : b.dataset.year===year;
+    b.setAttribute('aria-pressed', String(selected));
+  }
+  const words = search.value.toLowerCase().trim().split(/\s+/);
+  let total = 0;
+  for(const p of papers){
+    const matchesYear = !year || (year==='2024' ? Number(p.dataset.year)<=2024 : p.dataset.year===year);
+    p.hidden = !matchesYear || !!(topic && !p.dataset.topics.split(' ').includes(topic)) ||
+      !words.every(w=>p.textContent.toLowerCase().includes(w));
+    if(!p.hidden) total++;
+  }
+  document.querySelector('#count').textContent=total;
+  document.querySelector('#empty').hidden=total!==0;
+}
+filters.forEach(b=>b.onclick=()=>{
+  if('topic' in b.dataset) topic=b.dataset.topic;
+  else year=b.dataset.year;
+  update();
+});
+search.oninput=()=>update();
+document.querySelector('#empty button').onclick=()=>{search.value=topic=year='';update()};
+document.querySelector('a[href="#people"]').onclick=()=>document.querySelector('details').open=true;
+for (const range of document.querySelectorAll('input[type=range]')){
+ range.oninput=()=>{
+  const f=range.closest('figure'), x=16+Number(range.value);
+  f.querySelector('.horizon').setAttribute('d','M'+x+' 12V86');
+  f.querySelector('text').setAttribute('x',x);
+  f.querySelector('output').textContent='T = '+range.value;
+  const t=Number(range.value);
+  const rewards=[[40,17],[60,45],[76,85]].map(([a,b])=>a*(1-Math.exp(-t/b)));
+  f.querySelector('figcaption').textContent='Illustration · highest at T · '+['green','orange','blue'][rewards.indexOf(Math.max(...rewards))];
+ };range.oninput();
+}
+update();
+</script></body></html>
